@@ -969,6 +969,8 @@
 
 			#main .avatar img {
 				display: block;
+				width: 122px;
+				height: 122px;
 				margin: 0 auto;
 				border-radius: 100%;
 				box-shadow: 0 0 0 1.5em #ffffff;
