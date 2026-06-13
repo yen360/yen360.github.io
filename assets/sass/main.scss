@@ -3,8 +3,9 @@
 @import 'libs/mixins';
 @import 'libs/vendor';
 @import 'libs/breakpoints';
-@import 'fontawesome-all.min.css';
-@import url('https://fonts.googleapis.com/css?family=Source+Sans+Pro:300');
+
+// Note: Font Awesome and the Source Sans Pro web font are loaded via
+// <link> tags in index.html (avoids a render-blocking @import chain).
 
 /*
 	Identity by HTML5 UP
