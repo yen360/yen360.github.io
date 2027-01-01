@@ -1,89 +1,184 @@
 <!DOCTYPE html>
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steven Tan — Senior Engineer, Industrial Automation, Singapore</title>
+<meta name="description" content="Senior automation engineer in Singapore, 10+ years in water/wastewater and semiconductor. Allen-Bradley, Ignition and Siemens, design to commissioning.">
+<meta name="author" content="Steven Tan">
+<meta name="theme-color" content="#414f57">
+<link rel="canonical" href="https://yen360.github.io/">
+<link rel="icon" href="images/avatar.png">
+<link rel="apple-touch-icon" href="images/avatar.png">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Steven Tan — Senior Engineer, Industrial Automation">
+<meta property="og:description" content="10+ years in industrial automation across water/wastewater and semiconductor. Allen-Bradley, Ignition and Siemens, design through commissioning.">
+<meta property="og:url" content="https://yen360.github.io/">
+<meta property="og:image" content="https://yen360.github.io/images/avatar.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Steven Tan","jobTitle":"Senior Engineer, Industrial Automation","address":{"@type":"PostalAddress","addressLocality":"Singapore","addressCountry":"SG"},"url":"https://yen360.github.io/","image":"https://yen360.github.io/images/avatar.png","sameAs":["https://www.linkedin.com/in/steventan1/","https://github.com/yen360"],"knowsAbout":["Industrial automation","PLC programming","SCADA","Allen-Bradley","Ignition","Siemens TIA Portal","Water and wastewater automation","Semiconductor automation"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600&display=swap">
+<style>
+:root{--ink:#313f47;--muted:#4c5d6a;--line:#d8dee2;--accent:#c24b73}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;font-family:"Source Sans Pro",Helvetica,sans-serif;color:var(--ink);line-height:1.65;
+background:linear-gradient(60deg,rgba(255,165,150,.55) 5%,rgba(0,228,255,.38)),url("images/bg.jpg") center/cover fixed #fff;
+min-height:100vh;padding:28px 16px 40px}
+a{color:var(--ink)}
+a:focus-visible{outline:3px solid #083a66;outline-offset:3px;border-radius:4px}
+.card{max-width:880px;margin:0 auto;background:rgba(255,255,255,.96);border-radius:8px;
+box-shadow:0 18px 50px rgba(49,63,71,.22);padding:48px 48px 36px}
+@media(max-width:640px){.card{padding:32px 22px 28px}body{padding:14px 10px 28px}}
+.hero{text-align:center}
+.hero img{width:122px;height:122px;border-radius:50%;box-shadow:0 0 0 10px #fff}
+h1{font-size:2.1rem;letter-spacing:.18em;text-transform:uppercase;font-weight:300;margin:18px 0 6px}
+.role{letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin:0}
+.place{letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin:2px 0 18px;font-size:.9rem}
+.lede{max-width:38em;margin:0 auto 22px;font-size:1.08rem;color:var(--muted)}
+.btn{display:inline-block;padding:10px 26px;border:1px solid #c8cccf;border-radius:999px;
+text-decoration:none;letter-spacing:.14em;text-transform:uppercase;font-size:.85rem;margin:0 5px 8px;transition:border-color .15s,color .15s}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+nav.toc{text-align:center;margin:26px 0 6px;padding-top:20px;border-top:1px solid var(--line)}
+nav.toc a{margin:0 12px;text-decoration:none;letter-spacing:.16em;text-transform:uppercase;font-size:.82rem;color:var(--muted)}
+nav.toc a:hover{color:var(--accent)}
+.snapshot{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:28px 0 6px;text-align:center}
+.snapshot div{background:#f6f8f9;border-radius:8px;padding:16px 10px}
+.snapshot b{display:block;font-size:1.25rem;letter-spacing:.06em}
+.snapshot span{color:var(--muted);font-size:.9rem}
+section{padding:30px 0 6px;border-top:1px solid var(--line);margin-top:30px}
+h2{letter-spacing:.2em;text-transform:uppercase;font-weight:400;font-size:1.25rem;margin:0 0 14px}
+h3{margin:0 0 6px;font-size:1.05rem}
+p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.tile{border:1px solid var(--line);border-radius:8px;padding:20px}
+.tile p{margin:0}
+ul{margin:8px 0 0;padding-left:20px;color:var(--muted)}
+.lifecycle{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px;list-style:none;padding:0;margin:14px 0 0}
+.lifecycle li{border-top:3px solid var(--accent);padding-top:10px;color:var(--muted)}
+.lifecycle b{display:block;color:var(--ink);letter-spacing:.12em;text-transform:uppercase;font-size:.9rem;margin-bottom:4px}
+.tag{letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;color:var(--accent);font-weight:600}
+footer{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:.92rem}
+@media print{body{background:#fff;padding:0}.card{box-shadow:none}nav.toc{display:none}}
+</style>
+</head>
+<body>
+<main class="card">
+  <header class="hero">
+    <img src="images/avatar.png" alt="Steven Tan" width="122" height="122" decoding="async">
+    <h1>Steven Tan</h1>
+    <p class="role">Senior Engineer &bull; Industrial Automation</p>
+    <p class="place">Singapore</p>
+    <p class="lede">Industrial automation engineer with 10+ years across water/wastewater and semiconductor — PLC &amp; SCADA engineering on Allen-Bradley, Ignition and Siemens, from design through commissioning.</p>
+    <a class="btn" href="https://www.linkedin.com/in/steventan1/">LinkedIn</a>
+    <a class="btn" href="https://github.com/yen360">GitHub</a>
+    <nav class="toc" aria-label="Sections">
+      <a href="#experience">Experience</a>
+      <a href="#delivery">Delivery</a>
+      <a href="#platforms">Platforms</a>
+      <a href="#training">Training</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-		<title>Steven Tan — Senior Engineer</title>
-		<meta name="description" content="Steven Tan — Senior Engineer based in Singapore. Find me on LinkedIn, GitHub and more." />
-		<meta name="author" content="Steven Tan" />
-		<meta name="theme-color" content="#414f57" />
-		<link rel="canonical" href="https://yen360.github.io/" />
+  <div class="snapshot" role="group" aria-label="Profile at a glance">
+    <div><b>10+ Years</b><span>in industrial automation</span></div>
+    <div><b>2 Industries</b><span>water &amp; semiconductor</span></div>
+    <div><b>3 Platforms</b><span>Allen-Bradley, Ignition, Siemens</span></div>
+    <div><b>Full Lifecycle</b><span>design to commissioning</span></div>
+  </div>
 
-		<!-- Icons -->
-		<link rel="icon" href="images/avatar.png" />
-		<link rel="apple-touch-icon" href="images/avatar.png" />
+  <section id="experience">
+    <h2>Experience</h2>
+    <p>A decade-plus of hands-on automation engineering in two demanding process industries, where uptime, water quality and yield leave little room for guesswork.</p>
+    <div class="grid">
+      <div class="tile">
+        <h3>Water &amp; Wastewater</h3>
+        <p>PLC and SCADA control for water and wastewater treatment processes — systems that must run reliably around the clock, with clear operator visibility and alarms that mean something.</p>
+        <ul>
+          <li>Process control design and PLC programming</li>
+          <li>SCADA/HMI for plant-wide monitoring and control</li>
+          <li>Alarm management and fault-finding on live plant</li>
+        </ul>
+      </div>
+      <div class="tile">
+        <h3>Semiconductor</h3>
+        <p>Automation in semiconductor environments, where precision, repeatability and documentation discipline are non-negotiable and downtime is measured in lost production.</p>
+        <ul>
+          <li>Equipment and process automation</li>
+          <li>Integration with plant systems and instrumentation</li>
+          <li>Testing, validation support and commissioning</li>
+        </ul>
+      </div>
+    </div>
+    <h3 style="margin-top:24px">Senior engineering judgement</h3>
+    <p>Beyond programming: reading a process, questioning a design before it becomes a site problem, and leaving systems that the next engineer can understand, maintain and extend. Clear documentation and honest status reporting are part of the job, not an afterthought.</p>
+  </section>
 
-		<!-- Open Graph / social sharing -->
-		<meta property="og:type" content="website" />
-		<meta property="og:title" content="Steven Tan — Senior Engineer" />
-		<meta property="og:description" content="Senior Engineer based in Singapore. Find me on LinkedIn, GitHub and more." />
-		<meta property="og:url" content="https://yen360.github.io/" />
-		<meta property="og:image" content="https://yen360.github.io/images/avatar.png" />
-		<meta name="twitter:card" content="summary" />
+  <section id="delivery">
+    <h2>Full-Lifecycle Delivery</h2>
+    <p>Experience across the full project lifecycle, from design through commissioning.</p>
+    <ol class="lifecycle">
+      <li><b>Design</b>Control philosophy, I/O and architecture, functional specification.</li>
+      <li><b>Build</b>PLC programming and SCADA/HMI development on the chosen platform.</li>
+      <li><b>Test</b>Offline testing and fault-finding before anything reaches site.</li>
+      <li><b>Commission</b>Site commissioning, tuning with operators, and handover.</li>
+    </ol>
+  </section>
 
-		<!-- Fonts -->
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-		<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300&display=swap" />
+  <section id="platforms">
+    <h2>Platforms</h2>
+    <div class="grid">
+      <div class="tile">
+        <p class="tag">PLC Control</p>
+        <h3>Allen-Bradley</h3>
+        <p>Rockwell Automation PLC control — design, programming and commissioning of Allen-Bradley systems.</p>
+      </div>
+      <div class="tile">
+        <p class="tag">SCADA / HMI</p>
+        <h3>Ignition</h3>
+        <p>Inductive Automation Ignition for plant SCADA and HMI — visualisation, alarming and operations data.</p>
+      </div>
+      <div class="tile">
+        <p class="tag">PLC Control</p>
+        <h3>Siemens</h3>
+        <p>Siemens PLC engineering, with TIA Portal training in 2026.</p>
+      </div>
+    </div>
+  </section>
 
-		<!-- Styles -->
-		<link rel="stylesheet" href="assets/css/fontawesome-all.min.css" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+  <section id="training">
+    <h2>Training</h2>
+    <div class="tile">
+      <h3>Siemens TIA Portal training</h3>
+      <p>2026</p>
+    </div>
+  </section>
 
-		<!-- Wrapper -->
-			<div id="wrapper">
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>The best way to reach me is on LinkedIn.</p>
+    <a class="btn" href="https://www.linkedin.com/in/steventan1/">Connect on LinkedIn</a>
+  </section>
 
-				<!-- Main -->
-					<section id="main">
-						<header>
-							<span class="avatar"><img src="images/avatar.png" alt="Steven Tan" decoding="async" /></span>
-							<h1>Steven Tan</h1>
-							<p>Senior Engineer &nbsp;&bull;&nbsp; Singapore</p>
-						</header>
-						<footer>
-							<ul class="icons">
-								<li><a href="https://www.linkedin.com/in/steventan1/" class="icon brands fa-linkedin">LinkedIn</a></li>
-								<li><a href="https://github.com/yen360" class="icon brands fa-github">Github</a></li>
-								<li><a href="https://www.paypal.com/paypalme/stevie90" class="icon brands fa-paypal">Paypal</a></li>
-							</ul>
-							<ul class="icons">
-								<li><a href="https://linktr.ee/stevie90" class="icon fa fa-address-card">Linktree</a></li>
-								<li><a href="https://zaap.bio/stevie/" class="icon fa fa-user">Zaap</a></li>
-							</ul>
-						</footer>
-					</section>
+  <footer>
+    <p>Steven Tan &bull; Senior Engineer &bull; Singapore</p>
+    <p>&copy; Steven Tan</p>
+  </footer>
+</main>
 
-				<!-- Footer -->
-					<footer id="footer">
-						<ul class="copyright">
-							<li>&copy; Steven Tan</li><li>Buy me a coffee: <a href="https://www.buymeacoffee.com/stevie90">Here</a></li>
-						</ul>
-					</footer>
-
-			</div>
-
-		<!-- Scripts -->
-			<script>
-				window.addEventListener('load', function () {
-					document.body.classList.remove('is-preload');
-				});
-			</script>
-
-			<!-- Google tag (gtag.js) -->
-			<script async src="https://www.googletagmanager.com/gtag/js?id=G-CR5YZLBDTR"></script>
-			<script>
-				window.dataLayer = window.dataLayer || [];
-				function gtag(){ dataLayer.push(arguments); }
-				gtag('js', new Date());
-				gtag('config', 'G-CR5YZLBDTR');
-			</script>
-
-			<!-- Buy Me a Coffee widget -->
-			<script data-name="BMC-Widget" data-cfasync="false" src="https://cdnjs.buymeacoffee.com/1.0.0/widget.prod.min.js" data-id="stevie90" data-description="Support me on Buy me a coffee!" data-message="" data-color="#ff813f" data-position="Right" data-x_margin="18" data-y_margin="18"></script>
-
-	</body>
+<!-- Google tag (gtag.js) — carried over from the previous page -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CR5YZLBDTR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-CR5YZLBDTR');
+</script>
+</body>
 </html>
